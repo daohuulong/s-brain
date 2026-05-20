@@ -1,0 +1,21 @@
+# Java / Maven
+backend/target/
+*.class
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Local data, secrets, model caches — never commit
+.env
+.env.local
+data/
+ollama/
+
+# OS / editor
+.DS_Store
+.idea/
+*.iml
+.vscode/
